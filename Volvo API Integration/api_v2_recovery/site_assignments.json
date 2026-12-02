@@ -1,12 +1,395 @@
 {
   "schema_version": 1,
-  "effective_date": "2026-11-18",
-  "source_file": "Caliber Mercantile - assets - 2026-11-18.xlsx",
-  "source_sha256": "14a5148178319e839ce6ca9215767397b99af3458816d2914dd0f9ad8b83548a",
+  "effective_date": "2026-12-02",
+  "source_file": "Caliber Mercantile - assets - 2026-12-02.xlsx",
+  "source_sha256": "0e964020fefdc232908c0d360aa6674d186b07054bc1752e8a9812d05c940f58",
   "active_only": true,
   "sites": {
+    "Jayant East": {
+      "count": 63,
+      "vehicles": [
+        {
+          "vin": "YV2XBZ0G9P8984700",
+          "name": "V216",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985042",
+          "name": "V241",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8985037",
+          "name": "V246",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8985287",
+          "name": "V247",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8985290",
+          "name": "V248",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8985291",
+          "name": "V249",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXR8985292",
+          "name": "V259",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8985623",
+          "name": "V278",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8985626",
+          "name": "V281",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8985629",
+          "name": "V284",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8985631",
+          "name": "V286",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8985635",
+          "name": "V290",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8985636",
+          "name": "V291",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8986030",
+          "name": "V297",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8986026",
+          "name": "V300",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8986027",
+          "name": "V301",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8986033",
+          "name": "V302",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8986038",
+          "name": "V303",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8986469",
+          "name": "V306",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8986470",
+          "name": "V307",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8986471",
+          "name": "V308",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8986473",
+          "name": "V310",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXR8986474",
+          "name": "V311",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8986475",
+          "name": "V312",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8986476",
+          "name": "V313",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8986478",
+          "name": "V315",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8986479",
+          "name": "V316",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8986480",
+          "name": "V317",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8986481",
+          "name": "V318",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8986503",
+          "name": "V319",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8986505",
+          "name": "V321",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8986506",
+          "name": "V322",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXR8986507",
+          "name": "V323",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8986508",
+          "name": "V324",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8986509",
+          "name": "V325",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXR8986510",
+          "name": "V326",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8986511",
+          "name": "V327",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8986512",
+          "name": "V328",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8986515",
+          "name": "V330",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8987612",
+          "name": "V337",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8987613",
+          "name": "V338",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8987614",
+          "name": "V339",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8987813",
+          "name": "V341",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8987800",
+          "name": "V342",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8987809",
+          "name": "V343",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8987824",
+          "name": "V344",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8988111",
+          "name": "V346",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8988119",
+          "name": "V347",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8988120",
+          "name": "V348",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8988209",
+          "name": "V349",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8989027",
+          "name": "V384",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8989032",
+          "name": "V387",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6S8993296",
+          "name": "V393",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXS8993298",
+          "name": "V395",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1S8993299",
+          "name": "V396",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8S8993302",
+          "name": "V397",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4S8993300",
+          "name": "V398",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6S8993301",
+          "name": "V399",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5S8993306",
+          "name": "V402",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9S8993308",
+          "name": "V404",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0S8993309",
+          "name": "V405",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7S8993310",
+          "name": "V406",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9S8993406",
+          "name": "V407",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        }
+      ]
+    },
     "Dhoptala": {
-      "count": 35,
+      "count": 38,
       "vehicles": [
         {
           "vin": "YV2XG30G6T8902964",
@@ -217,11 +600,29 @@
           "name": "V 988",
           "service_status": "Active",
           "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G7V8903320",
+          "name": "V1024",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6V8903406",
+          "name": "V1026",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8V8903407",
+          "name": "V1027",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
         }
       ]
     },
     "Dudhichua East": {
-      "count": 155,
+      "count": 154,
       "vehicles": [
         {
           "vin": "YV2XG30G3T8900735",
@@ -770,12 +1171,6 @@
           "service_subscriptions": "Fuel & Environment"
         },
         {
-          "vin": "YV2XG30G5T8901529",
-          "name": "V840",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
           "vin": "YV2XG30G1T8901530",
           "name": "V841",
           "service_status": "Active",
@@ -1156,14 +1551,8 @@
       ]
     },
     "Dudhichua West": {
-      "count": 117,
+      "count": 116,
       "vehicles": [
-        {
-          "vin": "YV2XBZ0GXS8994175",
-          "name": "421",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
         {
           "vin": "YV2XBZ0G4S8994267",
           "name": "423",
@@ -1863,7 +2252,7 @@
       ]
     },
     "Gouri": {
-      "count": 131,
+      "count": 141,
       "vehicles": [
         {
           "vin": "YV2XG30GXT8900389",
@@ -2466,6 +2855,66 @@
           "service_subscriptions": "Fuel & Environment"
         },
         {
+          "vin": "YV2XG30G2V8903306",
+          "name": "V1015",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6V8903308",
+          "name": "V1016",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8V8903309",
+          "name": "V1017",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6V8903311",
+          "name": "V1018",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXV8903313",
+          "name": "V1019",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5V8903316",
+          "name": "V1020",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G7V8903317",
+          "name": "V1021",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G9V8903318",
+          "name": "V1022",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G0V8903319",
+          "name": "V1023",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8V8903410",
+          "name": "V1028",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
           "vin": "YV2XG30G2T8902847",
           "name": "V959-902847",
           "service_status": "Active",
@@ -2648,1227 +3097,6 @@
         {
           "vin": "YV2XG30G1V8903099",
           "name": "V994-903099",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        }
-      ]
-    },
-    "Jayant East": {
-      "count": 63,
-      "vehicles": [
-        {
-          "vin": "YV2XBZ0G9P8984700",
-          "name": "V216",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985042",
-          "name": "V241",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8985037",
-          "name": "V246",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8985287",
-          "name": "V247",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8985290",
-          "name": "V248",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8985291",
-          "name": "V249",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXR8985292",
-          "name": "V259",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8985623",
-          "name": "V278",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8985626",
-          "name": "V281",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8985629",
-          "name": "V284",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8985631",
-          "name": "V286",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8985635",
-          "name": "V290",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8985636",
-          "name": "V291",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8986030",
-          "name": "V297",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8986026",
-          "name": "V300",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8986027",
-          "name": "V301",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8986033",
-          "name": "V302",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8986038",
-          "name": "V303",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8986469",
-          "name": "V306",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8986470",
-          "name": "V307",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8986471",
-          "name": "V308",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8986473",
-          "name": "V310",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXR8986474",
-          "name": "V311",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8986475",
-          "name": "V312",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8986476",
-          "name": "V313",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8986478",
-          "name": "V315",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8986479",
-          "name": "V316",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8986480",
-          "name": "V317",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8986481",
-          "name": "V318",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8986503",
-          "name": "V319",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8986505",
-          "name": "V321",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8986506",
-          "name": "V322",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXR8986507",
-          "name": "V323",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8986508",
-          "name": "V324",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8986509",
-          "name": "V325",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXR8986510",
-          "name": "V326",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8986511",
-          "name": "V327",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8986512",
-          "name": "V328",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8986515",
-          "name": "V330",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8987612",
-          "name": "V337",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8987613",
-          "name": "V338",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8987614",
-          "name": "V339",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8987813",
-          "name": "V341",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8987800",
-          "name": "V342",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8987809",
-          "name": "V343",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8987824",
-          "name": "V344",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8988111",
-          "name": "V346",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8988119",
-          "name": "V347",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8988120",
-          "name": "V348",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8988209",
-          "name": "V349",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8989027",
-          "name": "V384",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8989032",
-          "name": "V387",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6S8993296",
-          "name": "V393",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXS8993298",
-          "name": "V395",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1S8993299",
-          "name": "V396",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8S8993302",
-          "name": "V397",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4S8993300",
-          "name": "V398",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6S8993301",
-          "name": "V399",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5S8993306",
-          "name": "V402",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9S8993308",
-          "name": "V404",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0S8993309",
-          "name": "V405",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7S8993310",
-          "name": "V406",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9S8993406",
-          "name": "V407",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        }
-      ]
-    },
-    "Jayant Hard Bench": {
-      "count": 39,
-      "vehicles": [
-        {
-          "vin": "YV2XBZ0G0P8976596",
-          "name": "V117",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8976597",
-          "name": "V118",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4P8976598",
-          "name": "V119",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7P8976594",
-          "name": "V120",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8976595",
-          "name": "V121",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4P8978271",
-          "name": "V148",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXP8978274",
-          "name": "V149",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1P8978275",
-          "name": "V150",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3P8978276",
-          "name": "V151",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5P8978277",
-          "name": "V152",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1P8978714",
-          "name": "V153",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3P8978715",
-          "name": "V154",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8978721",
-          "name": "V155",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8978723",
-          "name": "V156",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8P8978726",
-          "name": "V157",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8979080",
-          "name": "V158",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXP8979084",
-          "name": "V160",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6P8979079",
-          "name": "V161",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8P8979083",
-          "name": "V162",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8984065",
-          "name": "V188",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8984439",
-          "name": "V189",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8984440",
-          "name": "V190",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8984442",
-          "name": "V191",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1P8984447",
-          "name": "V192",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0P8984441",
-          "name": "V193",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6P8984444",
-          "name": "V194",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXP8984446",
-          "name": "V195",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8P8984445",
-          "name": "V196",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4P8984443",
-          "name": "V197",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3P8984448",
-          "name": "V198",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8984454",
-          "name": "V199",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0P8984455",
-          "name": "V200",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8984456",
-          "name": "V201",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3P8984692",
-          "name": "V205",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0P8984696",
-          "name": "V206",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4P8984698",
-          "name": "V207",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5P8984693",
-          "name": "V208",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7P8984694",
-          "name": "V209",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1P8984691",
-          "name": "V213",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        }
-      ]
-    },
-    "Jayant West Top": {
-      "count": 99,
-      "vehicles": [
-        {
-          "vin": "YV2XG30G9T8900738",
-          "name": "V-758",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G6T8901037",
-          "name": "V-777",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G8T8901038",
-          "name": "V-778",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30GXT8901039",
-          "name": "V-779",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G8T8901041",
-          "name": "V-780",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30GXT8901042",
-          "name": "V-781",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G1T8901043",
-          "name": "V-782",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901044",
-          "name": "V-783",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G5T8901045",
-          "name": "V-784",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G7T8901046",
-          "name": "V-785",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G9T8901047",
-          "name": "V-786",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G0T8901048",
-          "name": "V-787",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G6T8901040",
-          "name": "V-788",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G2T8901049",
-          "name": "V-789",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G9T8901050",
-          "name": "V-790",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G2T8901052",
-          "name": "V-791",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G8T8901055",
-          "name": "V-792",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30GXT8901056",
-          "name": "V-793",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G1T8901057",
-          "name": "V-794",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901058",
-          "name": "V-795",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G1T8901060",
-          "name": "V-796",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901061",
-          "name": "V-797",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G4T8901053",
-          "name": "V-798",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G6T8901054",
-          "name": "V-799",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G5T8901059",
-          "name": "V-800",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G7T8901063",
-          "name": "V-802",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G0T8901051",
-          "name": "V-803",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G6T8901068",
-          "name": "V-804",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G4T8901702",
-          "name": "V-857",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G6T8901703",
-          "name": "V-858",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G8T8901704",
-          "name": "V-859",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30GXT8901705",
-          "name": "V-860",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G1T8901706",
-          "name": "V-861",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901707",
-          "name": "V-862",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901688",
-          "name": "V-863",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8901710",
-          "name": "V-866",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G5T8901711",
-          "name": "V-867",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G2T8901715",
-          "name": "V-871",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3P8984689",
-          "name": "V203",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXP8984690",
-          "name": "V204",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8984697",
-          "name": "V210",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8984705",
-          "name": "V211",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8984706",
-          "name": "V212",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9P8984695",
-          "name": "V214",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6P8984699",
-          "name": "V215",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2P8984702",
-          "name": "V217",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8984703",
-          "name": "V218",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8984704",
-          "name": "V219",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985025",
-          "name": "V220",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8985026",
-          "name": "V221",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8985028",
-          "name": "V223",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8985029",
-          "name": "V224",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8985043",
-          "name": "V237",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8985273",
-          "name": "V238",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8985274",
-          "name": "V239",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985039",
-          "name": "V240",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8985044",
-          "name": "V242",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8985622",
-          "name": "V277",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985624",
-          "name": "V279",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8985625",
-          "name": "V280",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8985630",
-          "name": "V285",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXR8985633",
-          "name": "V288",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8985634",
-          "name": "V289",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8985637",
-          "name": "V292",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985638",
-          "name": "V293",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0R8985639",
-          "name": "V294",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8985640",
-          "name": "V295",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G9R8985641",
-          "name": "V296",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8986034",
-          "name": "V298",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8986020",
-          "name": "V299",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G2R8986212",
-          "name": "V304",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8986472",
-          "name": "V309",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8986504",
-          "name": "V320",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8986514",
-          "name": "V329",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8987810",
-          "name": "V340",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8988109",
-          "name": "V345",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6R8988674",
-          "name": "V374",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8988675",
-          "name": "V375",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8988678",
-          "name": "V377",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1R8989019",
-          "name": "V378",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8R8989020",
-          "name": "V379",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3R8989023",
-          "name": "V381",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G5R8989024",
-          "name": "V382",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G7R8989025",
-          "name": "V383",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G4R8989029",
-          "name": "V385",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G8S8993297",
-          "name": "V394",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0GXS8993303",
-          "name": "V400",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G3S8993305",
-          "name": "V401",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G1S8993304",
-          "name": "V408",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0S8993407",
-          "name": "V409",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G0S8993410",
-          "name": "V410",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XBZ0G6S8993413",
-          "name": "V412",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G5T8901062",
-          "name": "V801",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30GXT8902949",
-          "name": "V995-902949",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G3T8902954",
-          "name": "V996-902954",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G5T8902955",
-          "name": "V997-902955",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G2T8902959",
-          "name": "V998-902959",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G0T8902961",
-          "name": "V999-902961",
-          "service_status": "Active",
-          "service_subscriptions": "Fuel & Environment"
-        },
-        {
-          "vin": "YV2XG30G4T8902963",
-          "name": "YV2XG30G4T8902963",
           "service_status": "Active",
           "service_subscriptions": "Fuel & Environment"
         }
@@ -4509,6 +3737,844 @@
         {
           "vin": "YV2XG30G8T8902867",
           "name": "V957",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        }
+      ]
+    },
+    "Jayant West Top": {
+      "count": 99,
+      "vehicles": [
+        {
+          "vin": "YV2XG30G9T8900738",
+          "name": "V-758",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6T8901037",
+          "name": "V-777",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8T8901038",
+          "name": "V-778",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXT8901039",
+          "name": "V-779",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8T8901041",
+          "name": "V-780",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXT8901042",
+          "name": "V-781",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G1T8901043",
+          "name": "V-782",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901044",
+          "name": "V-783",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5T8901045",
+          "name": "V-784",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G7T8901046",
+          "name": "V-785",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G9T8901047",
+          "name": "V-786",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G0T8901048",
+          "name": "V-787",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6T8901040",
+          "name": "V-788",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G2T8901049",
+          "name": "V-789",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G9T8901050",
+          "name": "V-790",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G2T8901052",
+          "name": "V-791",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8T8901055",
+          "name": "V-792",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXT8901056",
+          "name": "V-793",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G1T8901057",
+          "name": "V-794",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901058",
+          "name": "V-795",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G1T8901060",
+          "name": "V-796",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901061",
+          "name": "V-797",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G4T8901053",
+          "name": "V-798",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6T8901054",
+          "name": "V-799",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5T8901059",
+          "name": "V-800",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G7T8901063",
+          "name": "V-802",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G0T8901051",
+          "name": "V-803",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6T8901068",
+          "name": "V-804",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G4T8901702",
+          "name": "V-857",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G6T8901703",
+          "name": "V-858",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G8T8901704",
+          "name": "V-859",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXT8901705",
+          "name": "V-860",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G1T8901706",
+          "name": "V-861",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901707",
+          "name": "V-862",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901688",
+          "name": "V-863",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8901710",
+          "name": "V-866",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5T8901711",
+          "name": "V-867",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G2T8901715",
+          "name": "V-871",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3P8984689",
+          "name": "V203",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXP8984690",
+          "name": "V204",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8984697",
+          "name": "V210",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8984705",
+          "name": "V211",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8984706",
+          "name": "V212",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8984695",
+          "name": "V214",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6P8984699",
+          "name": "V215",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8984702",
+          "name": "V217",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8984703",
+          "name": "V218",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8984704",
+          "name": "V219",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985025",
+          "name": "V220",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8985026",
+          "name": "V221",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8985028",
+          "name": "V223",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8985029",
+          "name": "V224",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8985043",
+          "name": "V237",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8985273",
+          "name": "V238",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8985274",
+          "name": "V239",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985039",
+          "name": "V240",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8985044",
+          "name": "V242",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8985622",
+          "name": "V277",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985624",
+          "name": "V279",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8985625",
+          "name": "V280",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8985630",
+          "name": "V285",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXR8985633",
+          "name": "V288",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8985634",
+          "name": "V289",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8985637",
+          "name": "V292",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985638",
+          "name": "V293",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0R8985639",
+          "name": "V294",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8985640",
+          "name": "V295",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9R8985641",
+          "name": "V296",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8986034",
+          "name": "V298",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8986020",
+          "name": "V299",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2R8986212",
+          "name": "V304",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8986472",
+          "name": "V309",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8986504",
+          "name": "V320",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8986514",
+          "name": "V329",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8987810",
+          "name": "V340",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8988109",
+          "name": "V345",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6R8988674",
+          "name": "V374",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8988675",
+          "name": "V375",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8988678",
+          "name": "V377",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1R8989019",
+          "name": "V378",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8R8989020",
+          "name": "V379",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3R8989023",
+          "name": "V381",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5R8989024",
+          "name": "V382",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7R8989025",
+          "name": "V383",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4R8989029",
+          "name": "V385",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8S8993297",
+          "name": "V394",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXS8993303",
+          "name": "V400",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3S8993305",
+          "name": "V401",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1S8993304",
+          "name": "V408",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0S8993407",
+          "name": "V409",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0S8993410",
+          "name": "V410",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6S8993413",
+          "name": "V412",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5T8901062",
+          "name": "V801",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30GXT8902949",
+          "name": "V995-902949",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G3T8902954",
+          "name": "V996-902954",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G5T8902955",
+          "name": "V997-902955",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G2T8902959",
+          "name": "V998-902959",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G0T8902961",
+          "name": "V999-902961",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XG30G4T8902963",
+          "name": "YV2XG30G4T8902963",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        }
+      ]
+    },
+    "Jayant Hard Bench": {
+      "count": 39,
+      "vehicles": [
+        {
+          "vin": "YV2XBZ0G0P8976596",
+          "name": "V117",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8976597",
+          "name": "V118",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4P8976598",
+          "name": "V119",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7P8976594",
+          "name": "V120",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8976595",
+          "name": "V121",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4P8978271",
+          "name": "V148",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXP8978274",
+          "name": "V149",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1P8978275",
+          "name": "V150",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3P8978276",
+          "name": "V151",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5P8978277",
+          "name": "V152",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1P8978714",
+          "name": "V153",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3P8978715",
+          "name": "V154",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8978721",
+          "name": "V155",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8978723",
+          "name": "V156",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8P8978726",
+          "name": "V157",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8979080",
+          "name": "V158",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXP8979084",
+          "name": "V160",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6P8979079",
+          "name": "V161",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8P8979083",
+          "name": "V162",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8984065",
+          "name": "V188",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8984439",
+          "name": "V189",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8984440",
+          "name": "V190",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8984442",
+          "name": "V191",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1P8984447",
+          "name": "V192",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0P8984441",
+          "name": "V193",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G6P8984444",
+          "name": "V194",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0GXP8984446",
+          "name": "V195",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G8P8984445",
+          "name": "V196",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4P8984443",
+          "name": "V197",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3P8984448",
+          "name": "V198",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G9P8984454",
+          "name": "V199",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0P8984455",
+          "name": "V200",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G2P8984456",
+          "name": "V201",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G3P8984692",
+          "name": "V205",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G0P8984696",
+          "name": "V206",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G4P8984698",
+          "name": "V207",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G5P8984693",
+          "name": "V208",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G7P8984694",
+          "name": "V209",
+          "service_status": "Active",
+          "service_subscriptions": "Fuel & Environment"
+        },
+        {
+          "vin": "YV2XBZ0G1P8984691",
+          "name": "V213",
           "service_status": "Active",
           "service_subscriptions": "Fuel & Environment"
         }

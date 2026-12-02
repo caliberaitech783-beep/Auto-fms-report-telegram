@@ -12,7 +12,7 @@ from asset_group_sync import sync_asset_groups
 from fleet_cache import FleetCache, reconcile_inventory
 
 BASE = Path(__file__).resolve().parents[1]
-COUNTS = {'Dhoptala':35,'Dudhichua East':155,'Dudhichua West':117,'Gouri':131,
+COUNTS = {'Dhoptala':38,'Dudhichua East':154,'Dudhichua West':116,'Gouri':141,
           'Jayant East':63,'Jayant Hard Bench':39,'Jayant West Top':99,'Majri':86,'Sasti':19}
 
 
@@ -42,9 +42,9 @@ class FullFleetTests(unittest.TestCase):
             config.write_text(json.dumps({'sites':{'Sasti':{'vehicles':[]}}}))
             current, info=sync_asset_groups(config,json.loads((BASE/'shifts.json').read_text()),root)
             self.assertEqual({s:n['count'] for s,n in current['sites'].items() if s!='Unknown sites'},COUNTS)
-            self.assertEqual(info['mapped'],744)
+            self.assertEqual(info['mapped'],755)
             vins=[v['vin'] for n in current['sites'].values() for v in n['vehicles']]
-            self.assertEqual(len(set(vins)),744)
+            self.assertEqual(len(set(vins)),755)
             self.assertTrue(all(v['service_status'] == 'Active'
                                 for group in current['sites'].values() for v in group['vehicles']))
             discovered = {'vin': 'YV2XG30G6T8902852', 'customerVehicleName': 'Sasti New'}
